@@ -1,0 +1,27 @@
+[submodule "start-axum-workspace"]
+	path = start-axum-workspace
+	url = https://github.com/leptos-rs/start-axum-workspace.git
+
+[submodule "start-trunk"]
+	path = start-trunk
+	url = https://github.com/leptos-rs/start-trunk.git
+
+[submodule "start-actix"]
+	path = start-actix
+	url = https://github.com/leptos-rs/start-actix.git
+
+[submodule "cargo-leptos"]
+	path = cargo-leptos
+	url = https://github.com/leptos-rs/cargo-leptos.git
+
+[submodule "start-axum"]
+	path = start-axum
+	url = https://github.com/leptos-rs/start-axum.git
+
+[submodule "leptos"]
+	path = leptos
+	url = https://github.com/leptos-rs/leptos.git
+
+[submodule "book"]
+	path = book
+	url = https://github.com/leptos-rs/book.git
